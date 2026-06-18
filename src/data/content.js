@@ -9,9 +9,9 @@ export const profile = {
   initials: 'HS',
   roles: ['Software Engineer', 'Full-Stack Developer', 'Java Developer'],
   location: 'Hyderabad, India',
-  email: 'harshvardhanvs7@gmail.com',
+  email: 'harshvarrdhansasane@gmail.com',
   phone: '+91 74988 76441',
-  linkedin: 'https://linkedin.com/in/harshvardhan-sasane',
+  linkedin: 'https://www.linkedin.com/in/harshvarrdhan-s-a4256928a/',
   github: 'https://github.com/', // placeholder — update with real handle
   resumeFile: '/Harshvardhan_Sasane_Resume.pdf',
   tagline:

@@ -34,7 +34,7 @@ export default function Contact() {
     {
       icon: FiLinkedin,
       label: 'LinkedIn',
-      value: 'linkedin.com/in/harshvardhan-sasane',
+      value: 'linkedin.com/in/harshvarrdhan-s-a4256928a/',
       href: profile.linkedin,
       external: true,
     },
